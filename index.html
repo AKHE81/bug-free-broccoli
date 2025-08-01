@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#3b82f6">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Sinklit">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Минималистично-футуристичный сайт бюрократической организации в синебелом поезде">
+    <meta name="keywords" content="sinklit, бюрократия, поезд, синкойны, организация">
+    <meta name="author" content="Sinklit Team">
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9InVybCgjZ3JhZGllbnQpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMxZTNhOGE7c3RvcC1vcGFjaXR5OjEiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojM2I4MmY2O3N0b3Atb3BhY2l0eToxIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyeiIvPgo8cGF0aCBkPSJNMTIgNkM4LjY5IDYgNiA4LjY5IDYgMTJzMi42OSA2IDYgNiA2LTIuNjkgNi02LTIuNjktNi02LTZ6Ii8+Cjwvc3ZnPgo=">
+    
+    <title>Sinklit - Бюрократическая организация</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    
+    <!-- iOS specific meta tags -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-touch-fullscreen" content="yes">
+</head>
+<body>
+<<<<<<< HEAD
+    <!-- Кнопка "Назад" в углу экрана -->
+    <div id="back-button" class="back-button" style="display: none;">
+        <button onclick="goBack()">← Назад</button>
+    </div>
+
+=======
+>>>>>>> b16ff3b84113a7659e0c530b23274abbce3a6f0c
+    <!-- Фоновая анимация -->
+    <div class="train-background">
+        <div class="stars"></div>
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="light-rays"></div>
+    </div>
+
+    <!-- Экран регистрации -->
+    <div id="registration-screen" class="screen active">
+        <div class="container">
+            <!-- История о Синклит -->
+            <div class="sinklit-story" id="sinklit-story">
+                <div class="story-content">
+                    <div class="story-header">
+                        <h2>🚂 Легенда о Синклит</h2>
+                        <button class="toggle-story" id="toggle-story">📖</button>
+                    </div>
+                    <div class="story-text" id="story-text">
+                        <p>В бескрайних просторах цифрового космоса, где время измеряется километрами, а расстояния — секундами, мчится по бесконечным рельсам легендарный поезд <strong>Синклит</strong>.</p>
+                        
+                        <p>Это не просто транспорт — это целая вселенная бюрократии, где каждый вагон — отдельный мир со своими законами, где синкойны текут рекой, а решения принимаются со скоростью света.</p>
+                        
+                        <p>Говорят, что Синклит появился в тот момент, когда первый чиновник задумался о том, как бы сделать бюрократию... <em>интересной</em>. И вот теперь он несётся сквозь пространство и время, собирая под свои сине-белые знамёна всех, кто готов погрузиться в мир, где 1 километр равен дню, а 1 сантиметр — секунде.</p>
+                        
+                        <p>В его вагонах кипит жизнь: здесь создаются задания, заключаются сделки, вершится правосудие, и даже лечатся души. А в самом конце поезда, в роскошном вагоне генеральных директоров, принимаются решения, которые меняют судьбы целых отделов.</p>
+                        
+                        <p>Но Синклит — это не просто поезд. Это <strong>живой организм</strong>, который дышит, думает и растёт. Каждый новый сотрудник добавляет ему энергии, каждое выполненное задание делает его сильнее, а каждый синкойн — это капля топлива для его бесконечного путешествия.</p>
+                        
+                        <p>В вагоне <em>"Исполнение решений"</em> работают самые быстрые и точные машины бюрократии. Они обрабатывают поручения со скоростью мысли, превращая хаос в порядок одним движением руки.</p>
+                        
+                        <p><em>"Учёт и технологии"</em> — это мозг Синклита. Здесь рождаются идеи, создаются задания и анализируются данные. Каждый алгоритм здесь — это новая нейронная связь в огромной цифровой нервной системе.</p>
+                        
+                        <p>В вагоне <em>"Рынок"</em> кипит торговля. Здесь можно купить всё: от простых талисманов до легендарных камней бесконечности. Говорят, что здесь даже продают <strong>"ледибаг"</strong> и <strong>"супер кота"</strong> — самых редких питомцев во вселенной Синклита.</p>
+                        
+                        <p><em>"Безопасность"</em> — это щит и меч поезда. Здесь работают те, кто защищает Синклит от внешних угроз и внутренних беспорядков. Они патрулируют вагоны днём и ночью, следя за порядком.</p>
+                        
+                        <p>В <em>"Больнице"</em> лечат не только тела, но и души. Здесь можно восстановить силы, получить консультацию или просто отдохнуть от суеты бюрократической жизни. Время здесь течёт по-особому — медленно и целебно.</p>
+                        
+                        <p>А в вагоне <em>"Генеральных директоров"</em>... О, это место окутано тайной! Доступ туда стоит <strong>10 миллионов синкойнов</strong>, и не каждый может себе это позволить. Но те, кто попадает туда, становятся частью элиты Синклита — принимают стратегические решения и определяют будущее всего поезда.</p>
+                        
+                        <p>И наконец, <em>"Суд"</em> — храм справедливости Синклита. Здесь разрешаются споры, выносятся приговоры и устанавливается правда. Каждое решение суда — это закон, который соблюдают все вагоны.</p>
+                        
+                        <p>Синклит никогда не останавливается. Он мчится сквозь время и пространство, собирая новых пассажиров, создавая новые истории и строя будущее бюрократии. Каждый, кто ступает на его борт, становится частью этой великой легенды.</p>
+                        
+                        <p>Добро пожаловать в Синклит — место, где бюрократия стала искусством, а поезд — домом для тысяч цифровых душ! 🌟</p>
+                        
+                        <p><em>P.S. Помните: в Синклите нет случайностей — только хорошо спланированные совпадения! 🚂✨</em></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="logo">
+                <h1>SINKLIT</h1>
+                <p>Бюрократическая организация в синебелом поезде</p>
+            </div>
+            
+            <div class="registration-form">
+                <h2>Регистрация нового сотрудника</h2>
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label for="username">Имя пользователя</label>
+                        <input type="text" id="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Зарегистрироваться</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Экран выбора отдела -->
+    <div id="department-screen" class="screen">
+        <div class="container">
+            <header class="header">
+                <div class="user-info">
+                    <span id="user-id"></span>
+                    <span id="user-balance"></span>
+                </div>
+                <button id="logout-btn" class="btn-secondary">Выйти</button>
+            </header>
+
+            <div class="departments-grid">
+                <h2>Выберите ваш отдел</h2>
+<<<<<<< HEAD
+                <div class="access-notice">
+                    <p>🎯 <strong>Отдел "Исполнение решений" - бесплатный!</strong> Остальные отделы требуют оплаты</p>
+=======
+                <div class="free-access-notice">
+                    <p>🎯 <strong>Первый отдел - бесплатно!</strong> Выберите любой отдел для начала работы</p>
+>>>>>>> b16ff3b84113a7659e0c530b23274abbce3a6f0c
+                </div>
+                <div class="vip-button-container" id="vip-button-container" style="display: none;">
+                    <button class="btn-vip" onclick="createUser75()">🎉 Создать VIP пользователя (ID 75, 20M синкойнов)</button>
+                </div>
+                <div class="departments">
+                    <div class="department-card" data-department="1">
+                        <div class="department-icon">🚂</div>
+                        <h3>Исполнение решений</h3>
+                        <p>Обработка и выполнение поручений</p>
+                    </div>
+                    <div class="department-card" data-department="2">
+                        <div class="department-icon">💻</div>
+                        <h3>Учёт и технологии</h3>
+                        <p>Создание заданий и управление системой</p>
+                    </div>
+                    <div class="department-card" data-department="3">
+                        <div class="department-icon">🛒</div>
+                        <h3>Рынок</h3>
+                        <p>Торговля и экономические операции</p>
+                    </div>
+                    <div class="department-card" data-department="4">
+                        <div class="department-icon">🛡️</div>
+                        <h3>Безопасность</h3>
+                        <p>Охрана и защита организации</p>
+                    </div>
+                    <div class="department-card" data-department="5">
+                        <div class="department-icon">🏥</div>
+                        <h3>Больница</h3>
+                        <p>Медицинские услуги и лечение</p>
+                    </div>
+                    <div class="department-card restricted" data-department="6">
+                        <div class="department-icon">👔</div>
+                        <h3>Генеральные директоры</h3>
+                        <p>Управление и стратегическое планирование</p>
+                        <div class="access-price">💰 10,000,000 синкойнов</div>
+                    </div>
+                    <div class="department-card" data-department="7">
+                        <div class="department-icon">⚖️</div>
+                        <h3>Суд</h3>
+                        <p>Разрешение споров и правовые вопросы</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Экран отдела -->
+    <div id="department-view" class="screen">
+        <div class="container">
+            <header class="header">
+                <button id="back-to-departments" class="btn-secondary">← Назад к отделам</button>
+                <div class="user-info">
+                    <span id="current-user-id"></span>
+                    <span id="current-user-balance"></span>
+<<<<<<< HEAD
+                    <button id="profile-btn" class="btn-profile">👤 Профиль</button>
+=======
+>>>>>>> b16ff3b84113a7659e0c530b23274abbce3a6f0c
+                </div>
+            </header>
+
+            <div class="department-content">
+                <div class="department-header">
+                    <h2 id="department-title"></h2>
+                    <p id="department-description"></p>
+                </div>
+
+                <div class="department-menu">
+                    <!-- Меню будет заполняться динамически -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+<<<<<<< HEAD
+    <!-- Экран профиля -->
+    <div id="profile-screen" class="screen">
+        <div class="container">
+            <header class="header">
+                <button id="back-to-departments" class="btn-secondary">← Назад к отделам</button>
+                <div class="user-info">
+                    <span id="profile-user-id"></span>
+                    <span id="profile-user-balance"></span>
+                </div>
+                <button id="logout-btn" class="btn-secondary">Выйти</button>
+            </header>
+
+            <div class="profile-content">
+                <h2>👤 Мой профиль</h2>
+                
+                <div class="profile-avatar-section">
+                    <div class="avatar-container">
+                        <img id="profile-avatar" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iNTAiIGZpbGw9IiM2YjcyODAiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAxMkMxNC4yMSAxMiAxNiAxMC4yMSAxNiA4UzE0LjIxIDQgMTIgNCA4IDUuNzkgOCA4czEuNzkgNCA0IDR6Ii8+CjxwYXRoIGQ9Ik0xMiAxNGMtMi42NyAwLTggMS4zNC04IDR2MmgxNnYtMmMwLTIuNjYtNS4zMy00LTgtNHoiLz4KPC9zdmc+Cg==" alt="Аватар" class="profile-avatar">
+                        <button id="change-avatar-btn" class="btn-secondary">📷 Сменить фото</button>
+                    </div>
+                </div>
+
+                <div class="profile-info">
+                    <div class="profile-section">
+                        <h3>📋 Основная информация</h3>
+                        <div class="info-item">
+                            <span class="info-label">ID пользователя:</span>
+                            <span class="info-value" id="profile-user-id-value"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Имя пользователя:</span>
+                            <span class="info-value" id="profile-username"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value" id="profile-email"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Баланс:</span>
+                            <span class="info-value" id="profile-balance"></span> синкойнов
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Дата регистрации:</span>
+                            <span class="info-value" id="profile-join-date"></span>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>🚪 Доступные отделы</h3>
+                        <div class="departments-list" id="profile-departments">
+                            <!-- Список отделов будет заполнен динамически -->
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>💰 История покупок</h3>
+                        <div class="access-history" id="profile-access-history">
+                            <!-- История покупок будет заполнена динамически -->
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>🎒 Инвентарь</h3>
+                        <div class="inventory-list" id="profile-inventory">
+                            <!-- Инвентарь будет заполнен динамически -->
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>🏆 Достижения</h3>
+                        <div class="achievements-list" id="profile-achievements">
+                            <!-- Достижения будут заполнены динамически -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+=======
+>>>>>>> b16ff3b84113a7659e0c530b23274abbce3a6f0c
+    <!-- Анимация перехода между вагонами -->
+    <div id="transition-overlay" class="transition-overlay">
+        <div class="transition-content">
+            <div class="train-moving">
+                <div class="train-car"></div>
+                <div class="train-car"></div>
+                <div class="train-car"></div>
+            </div>
+            <p>Переезжаем в новый вагон...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
